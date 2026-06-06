@@ -1,0 +1,157 @@
+body{
+  font-family: Arial,sans-serif;
+  text-align:center;
+  background:linear-gradient(135deg,#4facfe,#00f2fe);
+  min-height:100vh;
+  padding:20px;
+}
+
+.hidden{
+  display:none;
+}
+
+#quiz-box{
+  max-width:700px;
+  margin:auto;
+}
+
+#options{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.option-btn{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.option-btn.correct{
+  background:#28a745;
+  color:white;
+  font-weight:bold;
+}
+
+.option-btn.incorrect{
+  background:#dc3545;
+  color:white;
+  font-weight:bold;
+}
+
+.timer{
+  width:180px;
+  margin:20px auto;
+  padding:10px;
+  border-radius:10px;
+  color:white;
+  background:green;
+  font-weight:bold;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.top-left-buttons{
+  position:absolute;
+  top:20px;
+  left:20px;
+  display:flex;
+  gap:10px;
+  z-index:100;
+}
+
+.icon-btn{
+  padding:10px 15px;
+  background:#ff6b6b;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:14px;
+  font-weight:bold;
+  transition:background 0.3s;
+}
+
+.icon-btn:hover{
+  background:#ff5252;
+}
+
+#start-screen{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:30px;
+  max-width:600px;
+  margin:auto;
+  padding:40px;
+}
+
+#selection-container{
+  display:flex;
+  flex-direction:row;
+  gap:30px;
+  width:100%;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.selection-group{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  flex:1;
+  min-width:200px;
+}
+
+.selection-group label{
+  font-size:24px;
+  font-weight:bold;
+  color:white;
+  text-shadow:2px 2px 4px rgba(0,0,0,0.3);
+}
+
+#categorySelect,
+#difficultySelect{
+  padding:15px 20px;
+  font-size:18px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:white;
+  color:#333;
+  font-weight:bold;
+  min-height:50px;
+  transition:all 0.3s ease;
+}
+
+#categorySelect:hover,
+#difficultySelect:hover{
+  background:#f0f0f0;
+  transform:scale(1.05);
+}
+
+#startBtn{
+  padding:15px 50px;
+  font-size:20px;
+  background:#28a745;
+  color:white;
+  font-weight:bold;
+  transition:all 0.3s ease;
+  min-width:200px;
+  margin-top:20px;
+}
+
+#startBtn:hover{
+  background:#218838;
+  transform:scale(1.05);
+}
+
+#nextBtn{
+  margin-top:30px;
+}

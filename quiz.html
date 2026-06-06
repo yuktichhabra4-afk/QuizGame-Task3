@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="quiz-box">
+    <div class="top-left-buttons">
+      <button id="homeBtn" class="icon-btn">🏠 Home</button>
+      <button id="restartBtn" class="icon-btn">🔄 Restart</button>
+    </div>
+
+    <div class="timer" id="timerBox">
+      ⏳ Time Left: <span id="time">15</span>s
+    </div>
+
+    <h2 id="question"></h2>
+
+    <div id="options"></div>
+
+    <input
+      type="text"
+      id="fillInput"
+      placeholder="Type answer here"
+      class="hidden"
+    >
+
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <div id="result-box" class="hidden">
+    <h2>🎉 Quiz Completed</h2>
+    <p id="scoreText"></p>
+
+    <button onclick="restartQuiz()">
+      Restart Quiz
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="quiz-script.js"></script>
+
+</body>
+</html>
